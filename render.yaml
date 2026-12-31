@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: prasanth-portfolio
+    runtime: static
+    branch: main
+    rootDir: brewery-website-template/nextjs
+    buildCommand: npm ci && npm run build
+    staticPublishPath: out
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
